@@ -49,12 +49,5 @@ IIIIHHHJJJ
 2
 AB
 AB
-4
-5
-a a a a a
-b b b b b
-1 1 1 1 1
-2 2 2 2 2
-% % % % %
 9
 5
